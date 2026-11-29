@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-29T07:16:54.257Z",
+  "geradoEm": "2026-11-29T16:23:58.658Z",
   "streamers": {
     "bryannsz1": {
       "plataforma": "kick",
@@ -31,7 +31,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 114818,
+      "seguidores": 114817,
       "avatar": "https://files.kick.com/images/user/566844/profile_image/conversion/b7c25e92-f63a-4351-b49f-009682b87a46-fullsize.webp"
     },
     "leozaoo7": {
@@ -69,13 +69,13 @@
     },
     "pit9nn": {
       "plataforma": "kick",
-      "aoVivo": false,
-      "espectadores": 0,
-      "titulo": "",
-      "categoria": "",
-      "iniciadoEm": null,
-      "thumb": "",
-      "seguidores": 3768,
+      "aoVivo": true,
+      "espectadores": 8,
+      "titulo": "LIVE ATE O JOGO DO GREMIO, DUO COM O LERDAORP \n@PeterFivem - cpxgg ❗Pix❗Sociais ❗Comandos",
+      "categoria": "VALORANT",
+      "iniciadoEm": "2026-11-29T16:11:09.000Z",
+      "thumb": "https://stream.kick.com/thumbnails/livestream/140992843/thumb0/video_thumbnail/thumb0.jpg",
+      "seguidores": 3770,
       "avatar": "https://files.kick.com/images/user/29375164/profile_image/conversion/c7f38e37-36fe-49a8-851a-7f43034153b8-fullsize.webp"
     },
     "vinimt7": {
@@ -86,7 +86,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 5439,
+      "seguidores": 5681,
       "avatar": "https://files.kick.com/images/user/67964558/profile_image/conversion/805965cd-c0f6-4218-ad59-6b8d52ccbb8d-fullsize.webp"
     },
     "vinaolek": {
