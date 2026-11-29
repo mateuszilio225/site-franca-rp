@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-29T00:04:53.023Z",
+  "geradoEm": "2026-11-29T07:16:54.257Z",
   "streamers": {
     "bryannsz1": {
       "plataforma": "kick",
@@ -9,7 +9,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 1198,
+      "seguidores": 1197,
       "avatar": "https://files.kick.com/images/user/69276383/profile_image/conversion/89076e2c-33a8-4089-ac39-ce41af93a643-fullsize.webp"
     },
     "diparis7k": {
@@ -20,7 +20,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 5894,
+      "seguidores": 5892,
       "avatar": "https://files.kick.com/images/user/72602376/profile_image/conversion/d759276b-217b-4961-9317-47855f9942e7-fullsize.webp"
     },
     "kroozzns": {
@@ -47,13 +47,13 @@
     },
     "lizrp": {
       "plataforma": "kick",
-      "aoVivo": true,
-      "espectadores": 18,
-      "titulo": "EU ODEIO LOL - ep141",
-      "categoria": "League of Legends",
-      "iniciadoEm": "2026-11-28T21:34:16.000Z",
-      "thumb": "https://stream.kick.com/thumbnails/livestream/140849755/thumb0/video_thumbnail/thumb0.jpg",
-      "seguidores": 4233,
+      "aoVivo": false,
+      "espectadores": 0,
+      "titulo": "",
+      "categoria": "",
+      "iniciadoEm": null,
+      "thumb": "",
+      "seguidores": 4232,
       "avatar": "https://files.kick.com/images/user/12111249/profile_image/conversion/7dacc7d4-6208-4b79-918c-bf8bad05e7dd-fullsize.webp"
     },
     "mikotofps": {
@@ -64,7 +64,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 4253,
+      "seguidores": 4251,
       "avatar": "https://files.kick.com/images/user/9033827/profile_image/conversion/6e182406-7151-4730-8c19-b9d3699e2c23-fullsize.webp"
     },
     "pit9nn": {
@@ -75,7 +75,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 3769,
+      "seguidores": 3768,
       "avatar": "https://files.kick.com/images/user/29375164/profile_image/conversion/c7f38e37-36fe-49a8-851a-7f43034153b8-fullsize.webp"
     },
     "vinimt7": {
@@ -86,7 +86,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 5440,
+      "seguidores": 5439,
       "avatar": "https://files.kick.com/images/user/67964558/profile_image/conversion/805965cd-c0f6-4218-ad59-6b8d52ccbb8d-fullsize.webp"
     },
     "vinaolek": {
@@ -97,7 +97,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 28652,
+      "seguidores": 28651,
       "avatar": "https://files.kick.com/images/user/55534078/profile_image/conversion/0c3b8ebd-cc83-48f6-ada9-57b638db813f-fullsize.webp"
     },
     "mito7ofc": {
