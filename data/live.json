@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-03T21:07:24.162Z",
+  "geradoEm": "2026-12-04T10:39:26.371Z",
   "streamers": {
     "bryannsz1": {
       "plataforma": "kick",
@@ -20,18 +20,18 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 5920,
+      "seguidores": 5919,
       "avatar": "https://files.kick.com/images/user/72602376/profile_image/conversion/d759276b-217b-4961-9317-47855f9942e7-fullsize.webp"
     },
     "kroozzns": {
       "plataforma": "kick",
-      "aoVivo": true,
-      "espectadores": 843,
-      "titulo": "FOCO! DIA DE ROB RUN, QUALIFY & GTA 6!",
-      "categoria": "Rob Run",
-      "iniciadoEm": "2026-12-03T17:34:18.000Z",
+      "aoVivo": false,
+      "espectadores": 0,
+      "titulo": "",
+      "categoria": "",
+      "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 114840,
+      "seguidores": 114847,
       "avatar": "https://files.kick.com/images/user/566844/profile_image/conversion/b7c25e92-f63a-4351-b49f-009682b87a46-fullsize.webp"
     },
     "leozaoo7": {
@@ -53,18 +53,18 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 4223,
+      "seguidores": 4221,
       "avatar": "https://files.kick.com/images/user/12111249/profile_image/conversion/7dacc7d4-6208-4b79-918c-bf8bad05e7dd-fullsize.webp"
     },
     "mikotofps": {
       "plataforma": "kick",
-      "aoVivo": true,
-      "espectadores": 44,
-      "titulo": "Em busca da platina GTA VI! 74% e ROB RUN!!",
-      "categoria": "Rob Run",
-      "iniciadoEm": "2026-12-03T17:07:38.000Z",
+      "aoVivo": false,
+      "espectadores": 0,
+      "titulo": "",
+      "categoria": "",
+      "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 4253,
+      "seguidores": 4257,
       "avatar": "https://files.kick.com/images/user/9033827/profile_image/conversion/6e182406-7151-4730-8c19-b9d3699e2c23-fullsize.webp"
     },
     "pit9nn": {
@@ -80,13 +80,13 @@
     },
     "vinimt7": {
       "plataforma": "kick",
-      "aoVivo": true,
-      "espectadores": 121,
-      "titulo": "RETA FINAL DO ANO !pix !pc !sociais !brava #cpxgg #258",
-      "categoria": "Grand Theft Auto V (GTA)",
-      "iniciadoEm": "2026-12-03T19:02:44.000Z",
+      "aoVivo": false,
+      "espectadores": 0,
+      "titulo": "",
+      "categoria": "",
+      "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 5687,
+      "seguidores": 5688,
       "avatar": "https://files.kick.com/images/user/67964558/profile_image/conversion/805965cd-c0f6-4218-ad59-6b8d52ccbb8d-fullsize.webp"
     },
     "vinaolek": {
@@ -97,7 +97,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 28632,
+      "seguidores": 28633,
       "avatar": "https://files.kick.com/images/user/55534078/profile_image/conversion/0c3b8ebd-cc83-48f6-ada9-57b638db813f-fullsize.webp"
     },
     "mito7ofc": {
