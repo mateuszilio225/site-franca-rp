@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-07T04:36:59.008Z",
+  "geradoEm": "2026-12-07T16:19:31.367Z",
   "streamers": {
     "bryannsz1": {
       "plataforma": "kick",
@@ -14,13 +14,13 @@
     },
     "diparis7k": {
       "plataforma": "kick",
-      "aoVivo": true,
-      "espectadores": 21,
-      "titulo": "CHEATER POV /   - !pixgg !discord",
-      "categoria": "Rob Run",
-      "iniciadoEm": "2026-12-06T17:00:00.000Z",
+      "aoVivo": false,
+      "espectadores": 0,
+      "titulo": "",
+      "categoria": "",
+      "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 5918,
+      "seguidores": 5921,
       "avatar": "https://files.kick.com/images/user/72602376/profile_image/conversion/d759276b-217b-4961-9317-47855f9942e7-fullsize.webp"
     },
     "kroozzns": {
@@ -31,7 +31,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 114832,
+      "seguidores": 114831,
       "avatar": "https://files.kick.com/images/user/566844/profile_image/conversion/b7c25e92-f63a-4351-b49f-009682b87a46-fullsize.webp"
     },
     "leozaoo7": {
@@ -47,24 +47,24 @@
     },
     "lizrp": {
       "plataforma": "kick",
+      "aoVivo": true,
+      "espectadores": 21,
+      "titulo": "QUARTO EM REFORMA, FAVOR IGNORAR O BELO CENARIO DE FUNDO - ep145",
+      "categoria": "Cities: Skylines",
+      "iniciadoEm": "2026-12-07T14:27:57.000Z",
+      "thumb": "",
+      "seguidores": 4214,
+      "avatar": "https://files.kick.com/images/user/12111249/profile_image/conversion/7dacc7d4-6208-4b79-918c-bf8bad05e7dd-fullsize.webp"
+    },
+    "mikotofps": {
+      "plataforma": "kick",
       "aoVivo": false,
       "espectadores": 0,
       "titulo": "",
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 4216,
-      "avatar": "https://files.kick.com/images/user/12111249/profile_image/conversion/7dacc7d4-6208-4b79-918c-bf8bad05e7dd-fullsize.webp"
-    },
-    "mikotofps": {
-      "plataforma": "kick",
-      "aoVivo": true,
-      "espectadores": 48,
-      "titulo": "Em busca da platina GTA VI! 74% e ROB RUN!!",
-      "categoria": "Rob Run",
-      "iniciadoEm": "2026-12-06T18:54:55.000Z",
-      "thumb": "",
-      "seguidores": 4264,
+      "seguidores": 4265,
       "avatar": "https://files.kick.com/images/user/9033827/profile_image/conversion/6e182406-7151-4730-8c19-b9d3699e2c23-fullsize.webp"
     },
     "pit9nn": {
@@ -97,7 +97,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 28620,
+      "seguidores": 28619,
       "avatar": "https://files.kick.com/images/user/55534078/profile_image/conversion/0c3b8ebd-cc83-48f6-ada9-57b638db813f-fullsize.webp"
     },
     "mito7ofc": {
