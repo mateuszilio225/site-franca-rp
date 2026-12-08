@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-08T05:16:12.571Z",
+  "geradoEm": "2026-12-08T16:54:44.373Z",
   "streamers": {
     "bryannsz1": {
       "plataforma": "kick",
@@ -14,11 +14,11 @@
     },
     "diparis7k": {
       "plataforma": "kick",
-      "aoVivo": true,
-      "espectadores": 18,
-      "titulo": "CHEATER POV /   - !pixgg !discord",
-      "categoria": "Rob Run",
-      "iniciadoEm": "2026-12-07T20:22:02.000Z",
+      "aoVivo": false,
+      "espectadores": 0,
+      "titulo": "",
+      "categoria": "",
+      "iniciadoEm": null,
       "thumb": "",
       "seguidores": 5923,
       "avatar": "https://files.kick.com/images/user/72602376/profile_image/conversion/d759276b-217b-4961-9317-47855f9942e7-fullsize.webp"
@@ -31,7 +31,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 114823,
+      "seguidores": 114818,
       "avatar": "https://files.kick.com/images/user/566844/profile_image/conversion/b7c25e92-f63a-4351-b49f-009682b87a46-fullsize.webp"
     },
     "leozaoo7": {
@@ -47,22 +47,22 @@
     },
     "lizrp": {
       "plataforma": "kick",
-      "aoVivo": false,
-      "espectadores": 0,
-      "titulo": "",
-      "categoria": "",
-      "iniciadoEm": null,
+      "aoVivo": true,
+      "espectadores": 21,
+      "titulo": "jogando o jogo que mais gastei grana na vida depois de ANOS - ep146",
+      "categoria": "Overwatch",
+      "iniciadoEm": "2026-12-08T14:51:09.000Z",
       "thumb": "",
       "seguidores": 4211,
       "avatar": "https://files.kick.com/images/user/12111249/profile_image/conversion/7dacc7d4-6208-4b79-918c-bf8bad05e7dd-fullsize.webp"
     },
     "mikotofps": {
       "plataforma": "kick",
-      "aoVivo": true,
-      "espectadores": 50,
-      "titulo": "Em busca da platina GTA VI! 74% e ROB RUN!!",
-      "categoria": "Rob Run",
-      "iniciadoEm": "2026-12-07T20:02:59.000Z",
+      "aoVivo": false,
+      "espectadores": 0,
+      "titulo": "",
+      "categoria": "",
+      "iniciadoEm": null,
       "thumb": "",
       "seguidores": 4264,
       "avatar": "https://files.kick.com/images/user/9033827/profile_image/conversion/6e182406-7151-4730-8c19-b9d3699e2c23-fullsize.webp"
@@ -80,11 +80,11 @@
     },
     "vinimt7": {
       "plataforma": "kick",
-      "aoVivo": false,
-      "espectadores": 0,
-      "titulo": "",
-      "categoria": "",
-      "iniciadoEm": null,
+      "aoVivo": true,
+      "espectadores": 67,
+      "titulo": "OII !pix !pc !sociais !brava #259",
+      "categoria": "Grand Theft Auto V (GTA)",
+      "iniciadoEm": "2026-12-08T14:30:57.000Z",
       "thumb": "",
       "seguidores": 5686,
       "avatar": "https://files.kick.com/images/user/67964558/profile_image/conversion/e7ddea64-0722-4e47-924a-c5df089c6421-fullsize.webp"
@@ -97,7 +97,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 28613,
+      "seguidores": 28612,
       "avatar": "https://files.kick.com/images/user/55534078/profile_image/conversion/0c3b8ebd-cc83-48f6-ada9-57b638db813f-fullsize.webp"
     },
     "mito7ofc": {
