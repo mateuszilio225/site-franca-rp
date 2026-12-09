@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-09T02:21:44.470Z",
+  "geradoEm": "2026-12-09T15:14:02.715Z",
   "streamers": {
     "bryannsz1": {
       "plataforma": "kick",
@@ -9,7 +9,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 1190,
+      "seguidores": 1192,
       "avatar": "https://files.kick.com/images/user/69276383/profile_image/conversion/89076e2c-33a8-4089-ac39-ce41af93a643-fullsize.webp"
     },
     "diparis7k": {
@@ -20,18 +20,18 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 5924,
+      "seguidores": 5935,
       "avatar": "https://files.kick.com/images/user/72602376/profile_image/conversion/d759276b-217b-4961-9317-47855f9942e7-fullsize.webp"
     },
     "kroozzns": {
       "plataforma": "kick",
-      "aoVivo": true,
-      "espectadores": 544,
-      "titulo": "TENTANDO FINALIZAR O GTA VI! WIPE ROB RUN 🏆",
-      "categoria": "Counter-Strike 2",
-      "iniciadoEm": "2026-12-08T21:23:07.000Z",
+      "aoVivo": false,
+      "espectadores": 0,
+      "titulo": "",
+      "categoria": "",
+      "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 114867,
+      "seguidores": 114868,
       "avatar": "https://files.kick.com/images/user/566844/profile_image/conversion/b7c25e92-f63a-4351-b49f-009682b87a46-fullsize.webp"
     },
     "leozaoo7": {
@@ -47,24 +47,24 @@
     },
     "lizrp": {
       "plataforma": "kick",
+      "aoVivo": true,
+      "espectadores": 21,
+      "titulo": "voltando a saga do lolzinho - ep147",
+      "categoria": "League of Legends",
+      "iniciadoEm": "2026-12-09T14:02:10.000Z",
+      "thumb": "",
+      "seguidores": 4213,
+      "avatar": "https://files.kick.com/images/user/12111249/profile_image/conversion/7dacc7d4-6208-4b79-918c-bf8bad05e7dd-fullsize.webp"
+    },
+    "mikotofps": {
+      "plataforma": "kick",
       "aoVivo": false,
       "espectadores": 0,
       "titulo": "",
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 4206,
-      "avatar": "https://files.kick.com/images/user/12111249/profile_image/conversion/7dacc7d4-6208-4b79-918c-bf8bad05e7dd-fullsize.webp"
-    },
-    "mikotofps": {
-      "plataforma": "kick",
-      "aoVivo": true,
-      "espectadores": 63,
-      "titulo": "Em busca da platina GTA VI! 74% e ROB RUN!!",
-      "categoria": "Rob Run",
-      "iniciadoEm": "2026-12-09T00:09:39.000Z",
-      "thumb": "",
-      "seguidores": 4269,
+      "seguidores": 4277,
       "avatar": "https://files.kick.com/images/user/9033827/profile_image/conversion/6e182406-7151-4730-8c19-b9d3699e2c23-fullsize.webp"
     },
     "pit9nn": {
@@ -75,7 +75,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 3772,
+      "seguidores": 3775,
       "avatar": "https://files.kick.com/images/user/29375164/profile_image/conversion/c7f38e37-36fe-49a8-851a-7f43034153b8-fullsize.webp"
     },
     "vinimt7": {
@@ -86,7 +86,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 5689,
+      "seguidores": 5690,
       "avatar": "https://files.kick.com/images/user/67964558/profile_image/conversion/e7ddea64-0722-4e47-924a-c5df089c6421-fullsize.webp"
     },
     "vinaolek": {
@@ -97,7 +97,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 28612,
+      "seguidores": 28626,
       "avatar": "https://files.kick.com/images/user/55534078/profile_image/conversion/0c3b8ebd-cc83-48f6-ada9-57b638db813f-fullsize.webp"
     },
     "mito7ofc": {
