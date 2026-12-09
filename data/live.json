@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-08T16:54:44.373Z",
+  "geradoEm": "2026-12-09T02:21:44.470Z",
   "streamers": {
     "bryannsz1": {
       "plataforma": "kick",
@@ -9,7 +9,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 1189,
+      "seguidores": 1190,
       "avatar": "https://files.kick.com/images/user/69276383/profile_image/conversion/89076e2c-33a8-4089-ac39-ce41af93a643-fullsize.webp"
     },
     "diparis7k": {
@@ -20,18 +20,18 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 5923,
+      "seguidores": 5924,
       "avatar": "https://files.kick.com/images/user/72602376/profile_image/conversion/d759276b-217b-4961-9317-47855f9942e7-fullsize.webp"
     },
     "kroozzns": {
       "plataforma": "kick",
-      "aoVivo": false,
-      "espectadores": 0,
-      "titulo": "",
-      "categoria": "",
-      "iniciadoEm": null,
+      "aoVivo": true,
+      "espectadores": 544,
+      "titulo": "TENTANDO FINALIZAR O GTA VI! WIPE ROB RUN 🏆",
+      "categoria": "Counter-Strike 2",
+      "iniciadoEm": "2026-12-08T21:23:07.000Z",
       "thumb": "",
-      "seguidores": 114818,
+      "seguidores": 114867,
       "avatar": "https://files.kick.com/images/user/566844/profile_image/conversion/b7c25e92-f63a-4351-b49f-009682b87a46-fullsize.webp"
     },
     "leozaoo7": {
@@ -42,21 +42,10 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 738,
+      "seguidores": 737,
       "avatar": "https://files.kick.com/images/user/21274838/profile_image/conversion/8d7cd1b9-6eea-4929-a1d8-ed4a05e44412-fullsize.webp"
     },
     "lizrp": {
-      "plataforma": "kick",
-      "aoVivo": true,
-      "espectadores": 21,
-      "titulo": "jogando o jogo que mais gastei grana na vida depois de ANOS - ep146",
-      "categoria": "Overwatch",
-      "iniciadoEm": "2026-12-08T14:51:09.000Z",
-      "thumb": "",
-      "seguidores": 4211,
-      "avatar": "https://files.kick.com/images/user/12111249/profile_image/conversion/7dacc7d4-6208-4b79-918c-bf8bad05e7dd-fullsize.webp"
-    },
-    "mikotofps": {
       "plataforma": "kick",
       "aoVivo": false,
       "espectadores": 0,
@@ -64,7 +53,18 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 4264,
+      "seguidores": 4206,
+      "avatar": "https://files.kick.com/images/user/12111249/profile_image/conversion/7dacc7d4-6208-4b79-918c-bf8bad05e7dd-fullsize.webp"
+    },
+    "mikotofps": {
+      "plataforma": "kick",
+      "aoVivo": true,
+      "espectadores": 63,
+      "titulo": "Em busca da platina GTA VI! 74% e ROB RUN!!",
+      "categoria": "Rob Run",
+      "iniciadoEm": "2026-12-09T00:09:39.000Z",
+      "thumb": "",
+      "seguidores": 4269,
       "avatar": "https://files.kick.com/images/user/9033827/profile_image/conversion/6e182406-7151-4730-8c19-b9d3699e2c23-fullsize.webp"
     },
     "pit9nn": {
@@ -80,13 +80,13 @@
     },
     "vinimt7": {
       "plataforma": "kick",
-      "aoVivo": true,
-      "espectadores": 67,
-      "titulo": "OII !pix !pc !sociais !brava #259",
-      "categoria": "Grand Theft Auto V (GTA)",
-      "iniciadoEm": "2026-12-08T14:30:57.000Z",
+      "aoVivo": false,
+      "espectadores": 0,
+      "titulo": "",
+      "categoria": "",
+      "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 5686,
+      "seguidores": 5689,
       "avatar": "https://files.kick.com/images/user/67964558/profile_image/conversion/e7ddea64-0722-4e47-924a-c5df089c6421-fullsize.webp"
     },
     "vinaolek": {
