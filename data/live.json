@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-13T23:54:21.664Z",
+  "geradoEm": "2026-12-14T13:06:31.656Z",
   "streamers": {
     "bryannsz1": {
       "plataforma": "kick",
@@ -14,13 +14,13 @@
     },
     "diparis7k": {
       "plataforma": "kick",
-      "aoVivo": true,
-      "espectadores": 21,
-      "titulo": "WIPE DAY - !pixgg !discord",
-      "categoria": "Rob Run",
-      "iniciadoEm": "2026-12-13T18:41:46.000Z",
+      "aoVivo": false,
+      "espectadores": 0,
+      "titulo": "",
+      "categoria": "",
+      "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 5937,
+      "seguidores": 5940,
       "avatar": "https://files.kick.com/images/user/72602376/profile_image/conversion/d759276b-217b-4961-9317-47855f9942e7-fullsize.webp"
     },
     "kroozzns": {
@@ -31,7 +31,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 114773,
+      "seguidores": 114770,
       "avatar": "https://files.kick.com/images/user/566844/profile_image/conversion/b7c25e92-f63a-4351-b49f-009682b87a46-fullsize.webp"
     },
     "leozaoo7": {
@@ -42,7 +42,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 735,
+      "seguidores": 734,
       "avatar": "https://files.kick.com/images/user/21274838/profile_image/conversion/8d7cd1b9-6eea-4929-a1d8-ed4a05e44412-fullsize.webp"
     },
     "lizrp": {
@@ -58,13 +58,13 @@
     },
     "mikotofps": {
       "plataforma": "kick",
-      "aoVivo": true,
-      "espectadores": 38,
-      "titulo": "Wipe ROB RUN! NOVIDADES ESSA SEMANA!!!",
-      "categoria": "Rob Run",
-      "iniciadoEm": "2026-12-13T18:40:43.000Z",
+      "aoVivo": false,
+      "espectadores": 0,
+      "titulo": "",
+      "categoria": "",
+      "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 4271,
+      "seguidores": 4274,
       "avatar": "https://files.kick.com/images/user/9033827/profile_image/conversion/6e182406-7151-4730-8c19-b9d3699e2c23-fullsize.webp"
     },
     "pit9nn": {
