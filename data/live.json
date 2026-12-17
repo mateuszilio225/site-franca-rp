@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-16T22:49:42.372Z",
+  "geradoEm": "2026-12-17T02:55:39.028Z",
   "streamers": {
     "bryannsz1": {
       "plataforma": "kick",
@@ -26,12 +26,12 @@
     "kroozzns": {
       "plataforma": "kick",
       "aoVivo": true,
-      "espectadores": 873,
+      "espectadores": 628,
       "titulo": "PC FORMATADO! QUASE DEU RUIM 👌",
-      "categoria": "Grand Theft Auto V (GTA)",
+      "categoria": "Counter-Strike 2",
       "iniciadoEm": "2026-12-16T21:19:35.000Z",
       "thumb": "",
-      "seguidores": 114823,
+      "seguidores": 114828,
       "avatar": "https://files.kick.com/images/user/566844/profile_image/conversion/b7c25e92-f63a-4351-b49f-009682b87a46-fullsize.webp"
     },
     "leozaoo7": {
@@ -59,12 +59,12 @@
     "mikotofps": {
       "plataforma": "kick",
       "aoVivo": true,
-      "espectadores": 45,
+      "espectadores": 85,
       "titulo": "Wipe ROB RUN! NOVIDADES ESSA SEMANA!!!",
       "categoria": "Rob Run",
       "iniciadoEm": "2026-12-16T17:45:29.000Z",
       "thumb": "",
-      "seguidores": 4279,
+      "seguidores": 4283,
       "avatar": "https://files.kick.com/images/user/9033827/profile_image/conversion/6e182406-7151-4730-8c19-b9d3699e2c23-fullsize.webp"
     },
     "pit9nn": {
@@ -80,11 +80,11 @@
     },
     "vinimt7": {
       "plataforma": "kick",
-      "aoVivo": true,
-      "espectadores": 79,
-      "titulo": "+18 PARA DE CAIR LIVE. !pix !pc !sociais !brava #287",
-      "categoria": "Counter-Strike 2",
-      "iniciadoEm": "2026-12-16T20:25:44.000Z",
+      "aoVivo": false,
+      "espectadores": 0,
+      "titulo": "",
+      "categoria": "",
+      "iniciadoEm": null,
       "thumb": "",
       "seguidores": 5692,
       "avatar": "https://files.kick.com/images/user/67964558/profile_image/conversion/373e7d5b-5a3d-4a64-9da4-ae094fc0edac-fullsize.webp"
@@ -97,7 +97,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 28626,
+      "seguidores": 28627,
       "avatar": "https://files.kick.com/images/user/55534078/profile_image/conversion/0c3b8ebd-cc83-48f6-ada9-57b638db813f-fullsize.webp"
     },
     "mito7ofc": {
