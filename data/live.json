@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-17T02:55:39.028Z",
+  "geradoEm": "2026-12-17T09:30:32.631Z",
   "streamers": {
     "bryannsz1": {
       "plataforma": "kick",
@@ -20,18 +20,18 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 5959,
+      "seguidores": 5960,
       "avatar": "https://files.kick.com/images/user/72602376/profile_image/conversion/d759276b-217b-4961-9317-47855f9942e7-fullsize.webp"
     },
     "kroozzns": {
       "plataforma": "kick",
-      "aoVivo": true,
-      "espectadores": 628,
-      "titulo": "PC FORMATADO! QUASE DEU RUIM 👌",
-      "categoria": "Counter-Strike 2",
-      "iniciadoEm": "2026-12-16T21:19:35.000Z",
+      "aoVivo": false,
+      "espectadores": 0,
+      "titulo": "",
+      "categoria": "",
+      "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 114828,
+      "seguidores": 114831,
       "avatar": "https://files.kick.com/images/user/566844/profile_image/conversion/b7c25e92-f63a-4351-b49f-009682b87a46-fullsize.webp"
     },
     "leozaoo7": {
@@ -58,13 +58,13 @@
     },
     "mikotofps": {
       "plataforma": "kick",
-      "aoVivo": true,
-      "espectadores": 85,
-      "titulo": "Wipe ROB RUN! NOVIDADES ESSA SEMANA!!!",
-      "categoria": "Rob Run",
-      "iniciadoEm": "2026-12-16T17:45:29.000Z",
+      "aoVivo": false,
+      "espectadores": 0,
+      "titulo": "",
+      "categoria": "",
+      "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 4283,
+      "seguidores": 4282,
       "avatar": "https://files.kick.com/images/user/9033827/profile_image/conversion/6e182406-7151-4730-8c19-b9d3699e2c23-fullsize.webp"
     },
     "pit9nn": {
@@ -97,7 +97,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 28627,
+      "seguidores": 28626,
       "avatar": "https://files.kick.com/images/user/55534078/profile_image/conversion/0c3b8ebd-cc83-48f6-ada9-57b638db813f-fullsize.webp"
     },
     "mito7ofc": {
