@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-18T03:34:31.428Z",
+  "geradoEm": "2026-12-18T10:01:40.728Z",
   "streamers": {
     "bryannsz1": {
       "plataforma": "kick",
@@ -25,13 +25,13 @@
     },
     "kroozzns": {
       "plataforma": "kick",
-      "aoVivo": true,
-      "espectadores": 759,
-      "titulo": "FOCO, FORÇA E FÉ! DIA DE QUALIFY & UFC 6 + GTA 6!",
-      "categoria": "Counter-Strike 2",
-      "iniciadoEm": "2026-12-17T20:35:14.000Z",
+      "aoVivo": false,
+      "espectadores": 0,
+      "titulo": "",
+      "categoria": "",
+      "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 114839,
+      "seguidores": 114837,
       "avatar": "https://files.kick.com/images/user/566844/profile_image/conversion/b7c25e92-f63a-4351-b49f-009682b87a46-fullsize.webp"
     },
     "leozaoo7": {
@@ -64,7 +64,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 4281,
+      "seguidores": 4280,
       "avatar": "https://files.kick.com/images/user/9033827/profile_image/conversion/6e182406-7151-4730-8c19-b9d3699e2c23-fullsize.webp"
     },
     "pit9nn": {
@@ -86,7 +86,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 5693,
+      "seguidores": 5692,
       "avatar": "https://files.kick.com/images/user/67964558/profile_image/conversion/373e7d5b-5a3d-4a64-9da4-ae094fc0edac-fullsize.webp"
     },
     "vinaolek": {
@@ -97,7 +97,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 28627,
+      "seguidores": 28626,
       "avatar": "https://files.kick.com/images/user/55534078/profile_image/conversion/0c3b8ebd-cc83-48f6-ada9-57b638db813f-fullsize.webp"
     },
     "mito7ofc": {
