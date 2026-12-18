@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-18T10:01:40.728Z",
+  "geradoEm": "2026-12-18T16:11:32.931Z",
   "streamers": {
     "bryannsz1": {
       "plataforma": "kick",
@@ -47,11 +47,11 @@
     },
     "lizrp": {
       "plataforma": "kick",
-      "aoVivo": false,
-      "espectadores": 0,
-      "titulo": "",
-      "categoria": "",
-      "iniciadoEm": null,
+      "aoVivo": true,
+      "espectadores": 13,
+      "titulo": "SEI LA - ep152",
+      "categoria": "League of Legends",
+      "iniciadoEm": "2026-12-18T14:51:11.000Z",
       "thumb": "",
       "seguidores": 4195,
       "avatar": "https://files.kick.com/images/user/12111249/profile_image/conversion/7dacc7d4-6208-4b79-918c-bf8bad05e7dd-fullsize.webp"
@@ -97,7 +97,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 28626,
+      "seguidores": 28625,
       "avatar": "https://files.kick.com/images/user/55534078/profile_image/conversion/0c3b8ebd-cc83-48f6-ada9-57b638db813f-fullsize.webp"
     },
     "mito7ofc": {
