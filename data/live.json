@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-19T15:26:33.033Z",
+  "geradoEm": "2026-12-19T19:15:00.752Z",
   "streamers": {
     "bryannsz1": {
       "plataforma": "kick",
@@ -14,14 +14,14 @@
     },
     "diparis7k": {
       "plataforma": "kick",
-      "aoVivo": false,
-      "espectadores": 0,
-      "titulo": "",
-      "categoria": "",
-      "iniciadoEm": null,
+      "aoVivo": true,
+      "espectadores": 28,
+      "titulo": "AQUECENDO PRO PRIME - !pixgg !discord",
+      "categoria": "Grand Theft Auto V (GTA)",
+      "iniciadoEm": "2026-12-19T17:29:48.000Z",
       "thumb": "",
-      "seguidores": 5964,
-      "avatar": "https://files.kick.com/images/user/72602376/profile_image/conversion/d759276b-217b-4961-9317-47855f9942e7-fullsize.webp"
+      "seguidores": 5962,
+      "avatar": "https://files.kick.com/images/user/72602376/profile_image/conversion/9624d238-c38c-4071-90d1-f5814c81c453-fullsize.webp"
     },
     "kroozzns": {
       "plataforma": "kick",
@@ -31,7 +31,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 114831,
+      "seguidores": 114830,
       "avatar": "https://files.kick.com/images/user/566844/profile_image/conversion/b7c25e92-f63a-4351-b49f-009682b87a46-fullsize.webp"
     },
     "leozaoo7": {
@@ -75,16 +75,16 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 3775,
+      "seguidores": 3774,
       "avatar": "https://files.kick.com/images/user/29375164/profile_image/conversion/c7f38e37-36fe-49a8-851a-7f43034153b8-fullsize.webp"
     },
     "vinimt7": {
       "plataforma": "kick",
-      "aoVivo": true,
-      "espectadores": 68,
-      "titulo": "+18 ULTIMOS DIAS DE LIVE. !pix !pc !roblox !sociais !brava #290",
-      "categoria": "Euro Truck Simulator",
-      "iniciadoEm": "2026-12-19T15:03:18.000Z",
+      "aoVivo": false,
+      "espectadores": 0,
+      "titulo": "",
+      "categoria": "",
+      "iniciadoEm": null,
       "thumb": "",
       "seguidores": 5691,
       "avatar": "https://files.kick.com/images/user/67964558/profile_image/conversion/373e7d5b-5a3d-4a64-9da4-ae094fc0edac-fullsize.webp"
@@ -97,7 +97,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 28624,
+      "seguidores": 28623,
       "avatar": "https://files.kick.com/images/user/55534078/profile_image/conversion/0c3b8ebd-cc83-48f6-ada9-57b638db813f-fullsize.webp"
     },
     "mito7ofc": {
