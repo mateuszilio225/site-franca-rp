@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-19T04:04:47.097Z",
+  "geradoEm": "2026-12-19T09:59:03.371Z",
   "streamers": {
     "bryannsz1": {
       "plataforma": "kick",
@@ -20,7 +20,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 5965,
+      "seguidores": 5964,
       "avatar": "https://files.kick.com/images/user/72602376/profile_image/conversion/d759276b-217b-4961-9317-47855f9942e7-fullsize.webp"
     },
     "kroozzns": {
@@ -31,7 +31,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 114832,
+      "seguidores": 114833,
       "avatar": "https://files.kick.com/images/user/566844/profile_image/conversion/b7c25e92-f63a-4351-b49f-009682b87a46-fullsize.webp"
     },
     "leozaoo7": {
@@ -58,11 +58,11 @@
     },
     "mikotofps": {
       "plataforma": "kick",
-      "aoVivo": true,
-      "espectadores": 81,
-      "titulo": "Atualização ROB RUN! NOVIDADES EM JANEIRO!!!",
-      "categoria": "Rob Run",
-      "iniciadoEm": "2026-12-18T19:44:57.000Z",
+      "aoVivo": false,
+      "espectadores": 0,
+      "titulo": "",
+      "categoria": "",
+      "iniciadoEm": null,
       "thumb": "",
       "seguidores": 4284,
       "avatar": "https://files.kick.com/images/user/9033827/profile_image/conversion/6e182406-7151-4730-8c19-b9d3699e2c23-fullsize.webp"
@@ -75,7 +75,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 3774,
+      "seguidores": 3775,
       "avatar": "https://files.kick.com/images/user/29375164/profile_image/conversion/c7f38e37-36fe-49a8-851a-7f43034153b8-fullsize.webp"
     },
     "vinimt7": {
