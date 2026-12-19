@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-18T23:53:25.392Z",
+  "geradoEm": "2026-12-19T04:04:47.097Z",
   "streamers": {
     "bryannsz1": {
       "plataforma": "kick",
@@ -9,7 +9,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 1183,
+      "seguidores": 1182,
       "avatar": "https://files.kick.com/images/user/69276383/profile_image/conversion/89076e2c-33a8-4089-ac39-ce41af93a643-fullsize.webp"
     },
     "diparis7k": {
@@ -25,13 +25,13 @@
     },
     "kroozzns": {
       "plataforma": "kick",
-      "aoVivo": true,
-      "espectadores": 603,
-      "titulo": "RP MOBILE COM VOCÊS(BLACK RUSSIA) COM MUITA PREMIAÇÃO!",
-      "categoria": "Black Russia",
-      "iniciadoEm": "2026-12-18T22:34:04.000Z",
+      "aoVivo": false,
+      "espectadores": 0,
+      "titulo": "",
+      "categoria": "",
+      "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 114833,
+      "seguidores": 114832,
       "avatar": "https://files.kick.com/images/user/566844/profile_image/conversion/b7c25e92-f63a-4351-b49f-009682b87a46-fullsize.webp"
     },
     "leozaoo7": {
@@ -59,12 +59,12 @@
     "mikotofps": {
       "plataforma": "kick",
       "aoVivo": true,
-      "espectadores": 31,
+      "espectadores": 81,
       "titulo": "Atualização ROB RUN! NOVIDADES EM JANEIRO!!!",
       "categoria": "Rob Run",
       "iniciadoEm": "2026-12-18T19:44:57.000Z",
       "thumb": "",
-      "seguidores": 4282,
+      "seguidores": 4284,
       "avatar": "https://files.kick.com/images/user/9033827/profile_image/conversion/6e182406-7151-4730-8c19-b9d3699e2c23-fullsize.webp"
     },
     "pit9nn": {
