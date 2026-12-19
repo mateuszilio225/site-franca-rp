@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-19T19:15:00.752Z",
+  "geradoEm": "2026-12-19T22:19:25.097Z",
   "streamers": {
     "bryannsz1": {
       "plataforma": "kick",
@@ -14,13 +14,13 @@
     },
     "diparis7k": {
       "plataforma": "kick",
-      "aoVivo": true,
-      "espectadores": 28,
-      "titulo": "AQUECENDO PRO PRIME - !pixgg !discord",
-      "categoria": "Grand Theft Auto V (GTA)",
-      "iniciadoEm": "2026-12-19T17:29:48.000Z",
+      "aoVivo": false,
+      "espectadores": 0,
+      "titulo": "",
+      "categoria": "",
+      "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 5962,
+      "seguidores": 5964,
       "avatar": "https://files.kick.com/images/user/72602376/profile_image/conversion/9624d238-c38c-4071-90d1-f5814c81c453-fullsize.webp"
     },
     "kroozzns": {
