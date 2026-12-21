@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-21T13:14:17.682Z",
+  "geradoEm": "2026-12-21T21:43:39.723Z",
   "streamers": {
     "bryannsz1": {
       "plataforma": "kick",
@@ -14,13 +14,13 @@
     },
     "diparis7k": {
       "plataforma": "kick",
-      "aoVivo": false,
-      "espectadores": 0,
-      "titulo": "",
-      "categoria": "",
-      "iniciadoEm": null,
+      "aoVivo": true,
+      "espectadores": 33,
+      "titulo": "DIA DE WIPE / DO 0 A LAMBORGUINI EM UM DIA - !pixgg !discord",
+      "categoria": "Rob Run",
+      "iniciadoEm": "2026-12-21T16:22:37.000Z",
       "thumb": "",
-      "seguidores": 5965,
+      "seguidores": 5970,
       "avatar": "https://files.kick.com/images/user/72602376/profile_image/conversion/9624d238-c38c-4071-90d1-f5814c81c453-fullsize.webp"
     },
     "kroozzns": {
@@ -31,7 +31,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 114819,
+      "seguidores": 114820,
       "avatar": "https://files.kick.com/images/user/566844/profile_image/conversion/b7c25e92-f63a-4351-b49f-009682b87a46-fullsize.webp"
     },
     "leozaoo7": {
@@ -75,7 +75,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 3776,
+      "seguidores": 3777,
       "avatar": "https://files.kick.com/images/user/29375164/profile_image/conversion/c7f38e37-36fe-49a8-851a-7f43034153b8-fullsize.webp"
     },
     "vinimt7": {
@@ -86,7 +86,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 5707,
+      "seguidores": 5708,
       "avatar": "https://files.kick.com/images/user/67964558/profile_image/conversion/684dd576-e150-445b-9fb8-afff92e9d743-fullsize.webp"
     },
     "vinaolek": {
@@ -97,7 +97,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 28624,
+      "seguidores": 28623,
       "avatar": "https://files.kick.com/images/user/55534078/profile_image/conversion/0c3b8ebd-cc83-48f6-ada9-57b638db813f-fullsize.webp"
     },
     "mito7ofc": {
