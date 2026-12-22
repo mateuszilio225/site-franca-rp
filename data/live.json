@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-22T02:54:00.944Z",
+  "geradoEm": "2026-12-22T09:53:58.530Z",
   "streamers": {
     "bryannsz1": {
       "plataforma": "kick",
@@ -9,18 +9,18 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 1182,
+      "seguidores": 1181,
       "avatar": "https://files.kick.com/images/user/69276383/profile_image/conversion/89076e2c-33a8-4089-ac39-ce41af93a643-fullsize.webp"
     },
     "diparis7k": {
       "plataforma": "kick",
-      "aoVivo": true,
-      "espectadores": 51,
-      "titulo": "DIA DE WIPE / DO 0 A LAMBORGUINI EM UM DIA - !pixgg !discord",
-      "categoria": "Rob Run",
-      "iniciadoEm": "2026-12-21T16:22:37.000Z",
+      "aoVivo": false,
+      "espectadores": 0,
+      "titulo": "",
+      "categoria": "",
+      "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 5968,
+      "seguidores": 5977,
       "avatar": "https://files.kick.com/images/user/72602376/profile_image/conversion/9624d238-c38c-4071-90d1-f5814c81c453-fullsize.webp"
     },
     "kroozzns": {
@@ -31,7 +31,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 114818,
+      "seguidores": 114817,
       "avatar": "https://files.kick.com/images/user/566844/profile_image/conversion/b7c25e92-f63a-4351-b49f-009682b87a46-fullsize.webp"
     },
     "leozaoo7": {
@@ -75,7 +75,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 3775,
+      "seguidores": 3773,
       "avatar": "https://files.kick.com/images/user/29375164/profile_image/conversion/c7f38e37-36fe-49a8-851a-7f43034153b8-fullsize.webp"
     },
     "vinimt7": {
