@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-23T02:40:50.823Z",
+  "geradoEm": "2026-12-23T09:10:31.084Z",
   "streamers": {
     "bryannsz1": {
       "plataforma": "kick",
@@ -14,24 +14,24 @@
     },
     "diparis7k": {
       "plataforma": "kick",
-      "aoVivo": true,
-      "espectadores": 32,
-      "titulo": "CAMP KUSH !pixgg !discord",
-      "categoria": "Grand Theft Auto V (GTA)",
-      "iniciadoEm": "2026-12-22T21:48:10.000Z",
+      "aoVivo": false,
+      "espectadores": 0,
+      "titulo": "",
+      "categoria": "",
+      "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 5983,
+      "seguidores": 5984,
       "avatar": "https://files.kick.com/images/user/72602376/profile_image/conversion/9624d238-c38c-4071-90d1-f5814c81c453-fullsize.webp"
     },
     "kroozzns": {
       "plataforma": "kick",
-      "aoVivo": true,
-      "espectadores": 1104,
-      "titulo": "COMEÇANDO A SEMANA! DIA DE FIVEM E ZERAR O GTA VI!",
-      "categoria": "Grand Theft Auto VI (GTA)",
-      "iniciadoEm": "2026-12-22T20:53:27.000Z",
+      "aoVivo": false,
+      "espectadores": 0,
+      "titulo": "",
+      "categoria": "",
+      "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 114823,
+      "seguidores": 114824,
       "avatar": "https://files.kick.com/images/user/566844/profile_image/conversion/b7c25e92-f63a-4351-b49f-009682b87a46-fullsize.webp"
     },
     "leozaoo7": {
@@ -91,13 +91,13 @@
     },
     "vinaolek": {
       "plataforma": "kick",
-      "aoVivo": true,
-      "espectadores": 95,
-      "titulo": "FOCO OU NADA? !PIX !DISCORD",
-      "categoria": "Grand Theft Auto V (GTA)",
-      "iniciadoEm": "2026-12-23T00:38:37.000Z",
+      "aoVivo": false,
+      "espectadores": 0,
+      "titulo": "",
+      "categoria": "",
+      "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 28623,
+      "seguidores": 28627,
       "avatar": "https://files.kick.com/images/user/55534078/profile_image/conversion/0c3b8ebd-cc83-48f6-ada9-57b638db813f-fullsize.webp"
     },
     "mito7ofc": {
