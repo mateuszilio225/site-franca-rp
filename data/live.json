@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-24T21:08:09.316Z",
+  "geradoEm": "2026-12-25T01:20:01.471Z",
   "streamers": {
     "bryannsz1": {
       "plataforma": "kick",
@@ -69,11 +69,11 @@
     },
     "pit9nn": {
       "plataforma": "kick",
-      "aoVivo": true,
-      "espectadores": 5,
-      "titulo": "AQUELA ANTES DO NATAL -  ❗Pix ❗Brava ❗Sociais ❗Comandos",
-      "categoria": "Grand Theft Auto V (GTA)",
-      "iniciadoEm": "2026-12-24T18:59:56.000Z",
+      "aoVivo": false,
+      "espectadores": 0,
+      "titulo": "",
+      "categoria": "",
+      "iniciadoEm": null,
       "thumb": "",
       "seguidores": 3777,
       "avatar": "https://files.kick.com/images/user/29375164/profile_image/conversion/c7f38e37-36fe-49a8-851a-7f43034153b8-fullsize.webp"
