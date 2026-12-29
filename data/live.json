@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-28T21:31:03.513Z",
+  "geradoEm": "2026-12-29T03:58:00.952Z",
   "streamers": {
     "bryannsz1": {
       "plataforma": "kick",
@@ -64,18 +64,18 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 4278,
+      "seguidores": 4279,
       "avatar": "https://files.kick.com/images/user/9033827/profile_image/conversion/6e182406-7151-4730-8c19-b9d3699e2c23-fullsize.webp"
     },
     "pit9nn": {
       "plataforma": "kick",
-      "aoVivo": true,
-      "espectadores": 18,
-      "titulo": "MAIS UM EP NA BRAVA-  ❗Pix ❗Brava ❗Sociais ❗Comandos",
-      "categoria": "Grand Theft Auto V (GTA)",
-      "iniciadoEm": "2026-12-28T20:13:18.000Z",
+      "aoVivo": false,
+      "espectadores": 0,
+      "titulo": "",
+      "categoria": "",
+      "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 3780,
+      "seguidores": 3779,
       "avatar": "https://files.kick.com/images/user/29375164/profile_image/conversion/c7f38e37-36fe-49a8-851a-7f43034153b8-fullsize.webp"
     },
     "vinimt7": {
@@ -97,7 +97,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 28610,
+      "seguidores": 28607,
       "avatar": "https://files.kick.com/images/user/55534078/profile_image/conversion/0c3b8ebd-cc83-48f6-ada9-57b638db813f-fullsize.webp"
     },
     "mito7ofc": {
