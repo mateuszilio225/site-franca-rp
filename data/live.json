@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-30T22:15:31.136Z",
+  "geradoEm": "2026-12-31T02:50:34.301Z",
   "streamers": {
     "bryannsz1": {
       "plataforma": "kick",
@@ -20,7 +20,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 5980,
+      "seguidores": 5979,
       "avatar": "https://files.kick.com/images/user/72602376/profile_image/conversion/9624d238-c38c-4071-90d1-f5814c81c453-fullsize.webp"
     },
     "kroozzns": {
@@ -36,13 +36,13 @@
     },
     "leozaoo7": {
       "plataforma": "kick",
-      "aoVivo": true,
-      "espectadores": 15,
-      "titulo": "milagres acontecem... !pix",
-      "categoria": "Rob Run",
-      "iniciadoEm": "2026-12-30T18:50:13.000Z",
+      "aoVivo": false,
+      "espectadores": 0,
+      "titulo": "",
+      "categoria": "",
+      "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 733,
+      "seguidores": 734,
       "avatar": "https://files.kick.com/images/user/21274838/profile_image/conversion/8d7cd1b9-6eea-4929-a1d8-ed4a05e44412-fullsize.webp"
     },
     "lizrp": {
@@ -64,7 +64,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 4278,
+      "seguidores": 4277,
       "avatar": "https://files.kick.com/images/user/9033827/profile_image/conversion/6e182406-7151-4730-8c19-b9d3699e2c23-fullsize.webp"
     },
     "pit9nn": {
@@ -97,7 +97,7 @@
       "categoria": "",
       "iniciadoEm": null,
       "thumb": "",
-      "seguidores": 28596,
+      "seguidores": 28594,
       "avatar": "https://files.kick.com/images/user/55534078/profile_image/conversion/0c3b8ebd-cc83-48f6-ada9-57b638db813f-fullsize.webp"
     },
     "mito7ofc": {
